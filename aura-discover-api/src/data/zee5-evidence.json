@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "region": "IN",
+  "entries": {
+    "exp-sirf-ek-bandaa-kaafi-hai-2023-m": {
+      "title": "Sirf Ek Bandaa Kaafi Hai",
+      "releaseYear": 2023,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/movies/details/sirf-ek-bandaa-kaafi-hai/0-0-1z5359029",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-haddi-2023-m": {
+      "title": "Haddi",
+      "releaseYear": 2023,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/movies/details/haddi/0-0-1z5418670",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-despatch-2024-m": {
+      "title": "Despatch",
+      "releaseYear": 2024,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/movies/details/despatch/0-0-1z5658028",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-tarla-2023-m": {
+      "title": "Tarla",
+      "releaseYear": 2023,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/movies/details/tarla/0-0-1z5368704",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-bob-biswas-2021-m": {
+      "title": "Bob Biswas",
+      "releaseYear": 2021,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/movies/details/bob-biswas/0-0-1z544916",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-420-ipc-2021-m": {
+      "title": "420 IPC",
+      "releaseYear": 2021,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/movies/details/420-ipc/0-0-1z552045",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-rashmi-rocket-2021-m": {
+      "title": "Rashmi Rocket",
+      "releaseYear": 2021,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/movies/details/rashmi-rocket/0-0-1z513117",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-kadak-singh-2023-m": {
+      "title": "Kadak Singh",
+      "releaseYear": 2023,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/hi/movies/details/kadak-singh/0-0-1z5469034",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-dial-100-2021-m": {
+      "title": "Dial 100",
+      "releaseYear": 2021,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/hi/movies/details/dial-100/0-0-1z51248",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-sam-bahadur-2023-m": {
+      "title": "Sam Bahadur",
+      "releaseYear": 2023,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/movies/details/sam-bahadur/0-0-1z5500337",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-silence-2-the-night-owl-bar-shootout-2024-m": {
+      "title": "Silence 2: The Night Owl Bar Shootout",
+      "releaseYear": 2024,
+      "contentType": "MOVIE",
+      "sourceUrl": "https://www.zee5.com/hi/movies/details/silence-2-the-night-owl-bar-shootout/0-0-1z5535878",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-gyaarah-gyaarah-2024-s": {
+      "title": "Gyaarah Gyaarah",
+      "releaseYear": 2024,
+      "contentType": "SERIES",
+      "sourceUrl": "https://www.zee5.com/web-series/details/gyaarah-gyaarah/0-6-4z5371966",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-abhay-2019-s": {
+      "title": "Abhay",
+      "releaseYear": 2019,
+      "contentType": "SERIES",
+      "sourceUrl": "https://www.zee5.com/web-series/details/abhay/0-6-1298/bagged-and-tagged/0-1-174311",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-taj-divided-by-blood-2023-s": {
+      "title": "Taj: Divided by Blood",
+      "releaseYear": 2023,
+      "contentType": "SERIES",
+      "sourceUrl": "https://www.zee5.com/web-series/details/taj/0-6-4z5311140/succession/0-1-6z5311154",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    },
+    "exp-duranga-2022-s": {
+      "title": "Duranga",
+      "releaseYear": 2022,
+      "contentType": "SERIES",
+      "sourceUrl": "https://www.zee5.com/web-series/details/duranga/0-6-4z5193948/so-near-yet-so-far/0-1-6z5202699",
+      "checkedAt": "2026-12-24T00:00:00Z"
+    }
+  }
+}

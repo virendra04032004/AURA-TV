@@ -1,0 +1,10 @@
+Copy the app/ directory into the root of your existing AURA-TV project:
+
+app/src/main/java/com/aura/tv/discover/DiscoverConfig.kt
+app/src/main/java/com/aura/tv/discover/DiscoverModels.kt
+app/src/main/java/com/aura/tv/discover/DiscoverApiClient.kt
+app/src/main/java/com/aura/tv/discover/DiscoverStores.kt
+app/src/main/java/com/aura/tv/discover/TournamentEngine.kt
+app/src/main/java/com/aura/tv/discover/DiscoverActivity.kt
+
+Then follow MainActivity_Integration.txt and AndroidManifest_Additions.xml.

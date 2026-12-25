@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AuraTvLaunchTheme" parent="AppTheme">
+        <item name="android:windowBackground">@drawable/aura_startup_tv</item>
+        <item name="android:colorPrimary">#060C15</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="AuraDiscoverLaunchTheme" parent="AppTheme">
+        <item name="android:windowBackground">@drawable/aura_startup_discover</item>
+        <item name="android:colorPrimary">#060C15</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

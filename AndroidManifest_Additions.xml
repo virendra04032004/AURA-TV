@@ -1,0 +1,12 @@
+<!-- Add this permission directly under the <manifest> root if it is not already present. -->
+<uses-permission android:name="android.permission.INTERNET" />
+
+<!-- Merge this Activity entry inside your existing <application> element. -->
+<activity
+    android:name=".discover.DiscoverActivity"
+    android:exported="false"
+    android:screenOrientation="landscape" />
+
+<!-- Also add android:usesCleartextTraffic="true" to the EXISTING <application> opening tag.
+     Do not create another <application> element. Needed only while the development API uses HTTP.
+     For a production HTTPS API, remove the cleartext allowance. -->

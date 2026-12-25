@@ -1,0 +1,58 @@
+AURA DISCOVER — MAINACTIVITY INTEGRATION
+========================================
+
+Do not replace MainActivity.kt. Make only the three small edits below.
+
+1) IMPORT
+---------
+At the top of MainActivity.kt, add this import with the other imports:
+
+import com.aura.tv.discover.DiscoverActivity
+
+2) ADD A DISCOVER PILL TO THE TOP BAR
+------------------------------------
+Inside buildHome(), find these existing lines:
+
+        topBar.addView(TextView(this), LinearLayout.LayoutParams(0, WRAP, 1f))
+        topBar.addView(actionPill("Inputs") { openInputs() }, pillParams())
+
+Insert this line between them:
+
+        topBar.addView(actionPill("Discover") { openDiscover() }, pillParams())
+
+3) ADD DPAD RIGHT FROM THE NEUTRAL HOME POSITION
+------------------------------------------------
+Inside dispatchKeyEvent(), in the when (event.keyCode) block, add this branch:
+
+                KeyEvent.KEYCODE_DPAD_RIGHT -> {
+                    if (focus === homeAnchor) {
+                        openDiscover()
+                        return true
+                    }
+                }
+
+Keep the existing KEYCODE_DPAD_LEFT, DPAD_UP and DPAD_DOWN branches unchanged.
+
+4) ADD THE ACTIVITY LAUNCH FUNCTION
+-----------------------------------
+Inside MainActivity (for example, in the System actions section), add:
+
+    private fun openDiscover() {
+        try {
+            startActivity(Intent(this, DiscoverActivity::class.java))
+        } catch (_: Exception) {
+            showToast("AURA Discover could not be opened")
+        }
+    }
+
+The function must be inside MainActivity, not inside another function.
+
+NAVIGATION
+----------
+From AURA TV's neutral home position:
+- RIGHT opens AURA Discover.
+- LEFT continues to open Gaming Centre.
+- DOWN continues to enter the featured app tiles.
+- UP continues to focus the top bar.
+
+The Discover Activity returns to the existing launcher when BACK is pressed from its landing screen.

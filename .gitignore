@@ -1,0 +1,44 @@
+
+# Android build files
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.iml
+
+# Backend generated files
+node_modules/
+.wrangler/
+dist/
+coverage/
+
+# Credentials
+.env
+.env.*
+.dev.vars*
+**/access-token
+**/api-key
+**/api-url
+
+# Private caches and reports
+.cache/
+*watchmode-preview*
+*metadata-import-report.json
+*.log
+
+# Temporary files and backups
+*.bak
+*.metadata-backup
+*.zip
+__pycache__/
+
+# Old project and device backups
+/backups/
+/aura-discover-api-backup*/
+*-backup
+*-backup-*

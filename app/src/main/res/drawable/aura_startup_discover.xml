@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="radial" android:gradientRadius="280dp"
+                android:startColor="#11283A" android:endColor="#060C15" />
+        </shape>
+    </item>
+    <item android:width="320dp" android:height="160dp" android:gravity="center"
+        android:drawable="@drawable/aura_brand_discover_lockup" />
+</layer-list>
