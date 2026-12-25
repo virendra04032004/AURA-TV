@@ -240,8 +240,6 @@ The client access token in a personal APK is not a strong security boundary for 
 
 Streaming service names, logos, posters and other third-party artwork belong to their respective rights holders. AURA TV is an independent personal project and is not affiliated with these services. API access does not automatically grant redistribution rights to artwork or metadata. Respect provider terms, attribution and caching restrictions.
 
-No open-source license is asserted for this checkpoint. Keep the repository private until credentials, metadata and artwork rights have been reviewed.
-
 ## About the developer
 
 **Virendra Kshirsagar** — Artificial Intelligence and Data Science graduate, interested in building practical systems across AI/ML, software engineering and data engineering.
